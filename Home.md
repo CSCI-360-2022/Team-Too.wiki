@@ -1,8 +1,8 @@
 Welcome to the Team-Too wiki!
 Written by Wright, Chris, and John.
 
-# Vision
-------------------------------------------------------------------------------
+# **Vision**
+=====================================
 To implement a ticketing system with a working website that connects to the CofC events database, and allows users to purchase tickets for events. The system will then email the user a receipt of their purchase. 
 The system will:
 * Require a secure login & database
@@ -12,13 +12,14 @@ The system will:
 * Update the current ticket inventory
   * if time permits allow an event goer to reserve a seat.
 
-# Domain Model
+# **Domain Model**
 ---------------------------------------------------
-
-#Deliverables
-[TPD1](https://github.com/CSCI-360-2022/Team-Too/wiki/Deliverables)
 [Domain Model](https://github.com/CSCI-360-2022/Team-Too/wiki/Domain-Model)
 
-# Use Cases
+# **Use Cases**
 -----------------------------------------------------------
 [Use Cases](https://github.com/CSCI-360-2022/Team-Too/wiki/Use-Cases)
+
+# **Deliverables**
+----------------------------------------------------
+[TPD1](https://github.com/CSCI-360-2022/Team-Too/wiki/Deliverables)
