@@ -14,6 +14,9 @@ The system will:
 
 # Domain Model
 ---------------------------------------------------
+
+#Deliverables
+[TPD1](https://github.com/CSCI-360-2022/Team-Too/wiki/Deliverables)
 [Domain Model](https://github.com/CSCI-360-2022/Team-Too/wiki/Domain-Model)
 
 # Use Cases
