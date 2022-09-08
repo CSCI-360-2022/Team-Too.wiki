@@ -11,3 +11,11 @@ The system will:
 * Process payments & email receipts
 * Update the current ticket inventory
   * if time permits allow an event goer to reserve a seat.
+
+# Domain Model
+---------------------------------------------------
+[Domain Model](https://github.com/CSCI-360-2022/Team-Too/wiki/Domain-Model)
+
+# Use Cases
+-----------------------------------------------------------
+[Use Cases](https://github.com/CSCI-360-2022/Team-Too/wiki/Use-Cases)
