@@ -16,7 +16,7 @@
 --------
 * 3rd Nov: **TP D8 In Class (due 10 Nov 5:15)** Revise D7 per lessons learned and comments.
 --------
-10th Nov: **TP D9 In Class (due 17 Nov 5:15)** Produce state machine models of the UI for the ticketing system based on your previously defined system operations;
+* 10th Nov: **TP D9 In Class (due 17 Nov 5:15)**  Produce state machine models of the UI for the ticketing system based on your previously defined system operations;
 --------
 * 17th Nov: **TP D10 In Class (due 1 Dec 5:15)** Revise D9 per lessons learned and comments.
 --------
