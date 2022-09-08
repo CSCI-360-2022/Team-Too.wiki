@@ -23,3 +23,12 @@ The system will:
 # **Deliverables**
 ----------------------------------------------------
 [TPD1](https://github.com/CSCI-360-2022/Team-Too/wiki/Deliverables)
+
+# Supplemental Specs
+---------------------
+[Supplemental Specs]()
+
+# Glossary
+--------------------------------
+[Glossary]()
+
