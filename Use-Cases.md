@@ -18,7 +18,11 @@ Stakeholders and Interest:
 
 -Alumni: Want to know when events are happening and have easier access to buy them. Allows them to form groups easier to attend events. 
 
--People interested in the teams playing: 
+-People interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events. 
+
+Precondition: Eventgoer hasn't made an account on website.
+
+Success guarantees: Eventgoer information is saved. Able to see events happening and buy tickets. Able to use their Stripe account to buy tickets. 
 
 
 
