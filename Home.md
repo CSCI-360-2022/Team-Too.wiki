@@ -2,7 +2,7 @@ Welcome to the Team-Too wiki!
 Written by Wright, Chris, and John.
 
 # **Vision**
-=====================================
+=========
 To implement a ticketing system with a working website that connects to the CofC events database, and allows users to purchase tickets for events. The system will then email the user a receipt of their purchase. 
 The system will:
 * Require a secure login & database
