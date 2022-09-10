@@ -1,4 +1,4 @@
-#head1
+
                                                             Use Case UC1:
 
 Scope: Web-based
@@ -61,7 +61,7 @@ Extensions (or Alternative Flows):
 
 7. Eventgoer goes back to original website and logins. 
 
-#head2
+UC2
 
 Scope: Web-based
 
