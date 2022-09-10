@@ -1,7 +1,9 @@
-                                                                  Use Case UC1:
+                                                            Use Case UC1:
 
 Scope: Web-based
+
 Level: User-goal
+
 Primary Actor: Eventgoer
 
 Stakeholders and Interest:
