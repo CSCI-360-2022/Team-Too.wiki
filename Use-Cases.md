@@ -21,7 +21,7 @@ Stakeholders and Interest:
 
 -Alumni: Want to know when events are happening and have easier access to buy them. Allows them to form groups easier to attend events. 
 
--People interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events. 
+-Fan interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events. 
 
 Precondition: Eventgoer hasn't made an account on website.
 
@@ -67,7 +67,7 @@ Scope: Web-based
 
 Level: User-goal
 
-Primary Actor: Eventgoer
+Primary Actor: Fan interested seeing his team playing.
 
 Stakeholders and Interest:
 
@@ -83,6 +83,20 @@ Stakeholders and Interest:
 
 -Alumni: Want to know when events are happening and have easier access to buy them. Allows them to form groups easier to attend events. 
 
--People interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events. 
+-Fan interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events. 
+
+Precondition: None. 
+
+Successes Guarantee: They are able to find their favorite team and buy tickets to attend those events. 
+
+Main Success Scenario:
+
+1. Fan enters website. 
+
+2. Fan clicks to login and enter credentials to login. 
+
+3. 
+
+
                                                           
 
