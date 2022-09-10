@@ -1,7 +1,7 @@
                                                                   Use Case UC1:
 
 Scope: Web-based
-Level: User-goal?
+Level: User-goal
 Primary Actor: Eventgoer
 
 Stakeholders and Interest:
@@ -24,6 +24,38 @@ Precondition: Eventgoer hasn't made an account on website.
 
 Success guarantees: Eventgoer information is saved. Able to see events happening and buy tickets. Able to use their Stripe account to buy tickets. 
 
+Main Success Scenario (or Basic Flow):
 
+1. Eventgoer enters website. 
+
+2. Eventgoer clicks on "Make Account".
+
+3. Prompt pops up, allows them to put in a email and password. 
+
+4. Eventgoer clicks on finish. 
+
+5. Verification email is sent.
+
+6. Eventgoer responds to email, account is verified. 
+
+7. Eventgoer is able to go back to website, and login in.
+
+8. Able to browse events and click "buy tickets" for events. 
+
+Extensions (or Alternative Flows):
+
+1. Eventgoer goes to website to buy tickets. 
+
+2. Eventgoer selects an event he wants to attend, and selects to buy tickets.
+
+3. Gets prompted to make and account or continue as guest.
+
+4. Eventgoer clicks on make account. Gets prompted to enter email and password.
+
+5. Enter username and password, and submits account.
+
+6. Answers verification email.
+
+7. Eventgoer goes back to original website and logins. 
 
 
