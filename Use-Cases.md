@@ -13,7 +13,7 @@ Stakeholders and Interest:
 
 -Students at College of Charleston: Students want to know what is happening at CofC and where they can buy their tickets. 
 
--College of Charleston: Want to sell their tickets, and maximum capacity at events
+-College of Charleston: Want to sell their tickets, and maximize capacity at events
 
 -People who sell tickets: They want people to buy their tickets efficiently and at maximum capacity. 
 
@@ -75,7 +75,7 @@ Stakeholders and Interest:
 
 -Students at College of Charleston: Students want to know what is happening at CofC and where they can buy their tickets. 
 
--College of Charleston: Want to sell their tickets, and maximum capacity at events
+-College of Charleston: Want to sell their tickets, and maximimize capacity at events
 
 -People who sell tickets: They want people to buy their tickets efficiently and at maximum capacity. 
 
@@ -85,7 +85,7 @@ Stakeholders and Interest:
 
 -Fan interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events. 
 
-Precondition: None. 
+Precondition: Eventgoer has an already existing validated account.
 
 Successes Guarantee: They are able to find their favorite team and buy tickets to attend those events. 
 
