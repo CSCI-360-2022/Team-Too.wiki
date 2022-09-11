@@ -93,9 +93,21 @@ Main Success Scenario:
 
 1. Fan enters website. 
 
-2. Fan clicks to login and enter credentials to login. 
+2. Fan clicks to login and enter their credentials to login. 
 
-3. 
+3. Fan logins. Fan goes to search for their team.
+
+4. Fan finds their favorite team and dates they'll be playing.
+
+5. Fan selects "Add tickets to cart".
+
+6. Fan clicks on cart, and then checkout.
+
+7. Shows fan tickets they are buying, over-all cost, and asking to select Stripe to pay for it.
+
+8. Fan selects Strips, verifies credentials, and checks out. 
+
+9. Sales is completed, fan gets more ticket information via email. Fan is happy. 
 
 
                                                           
