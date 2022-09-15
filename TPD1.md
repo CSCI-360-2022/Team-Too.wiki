@@ -18,10 +18,6 @@ The system will:
 -----------------------------------------------------------
 [Use Cases](https://github.com/CSCI-360-2022/Team-Too/wiki/Use-Cases)
 
-# **Deliverables**
-----------------------------------------------------
-[TPD1](https://github.com/CSCI-360-2022/Team-Too/wiki/Deliverables)
-
 # Supplemental Specs
 ---------------------
 [Supplemental Specs](https://github.com/CSCI-360-2022/Team-Too/wiki/Supplemental-Specs)
