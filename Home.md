@@ -26,7 +26,7 @@ The system will:
 
 # Supplemental Specs
 ---------------------
-[Supplemental Specs]()
+[Supplemental Specs](https://github.com/CSCI-360-2022/Team-Too/wiki/Supplemental-Specs)
 
 # Glossary
 --------------------------------
