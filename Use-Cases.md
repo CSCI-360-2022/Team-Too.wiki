@@ -109,6 +109,18 @@ Main Success Scenario:
 
 9. Sales is completed, fan gets more ticket information via email. Fan is happy. 
 
+Extensions:
+
+1. Fan enters website.
+
+2. Fan tries to search for team. 
+
+3. Team doesn't exist. Gets prompted showing their is no matches.
+
+4. Fan manually searchers for team, by clicking on calendar. 
+
+5. Finds team. Buys tickets and is happy. 
+
 
                                                           
 
