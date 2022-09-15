@@ -30,5 +30,5 @@ The system will:
 
 # Glossary
 --------------------------------
-[Glossary]()
+[Glossary](https://github.com/CSCI-360-2022/Team-Too/wiki/Glossary)
 
