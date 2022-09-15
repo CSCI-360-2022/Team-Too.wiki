@@ -11,7 +11,8 @@ The system will:
 
 # **Domain Model**
 ---------------------------------------------------
-[Domain Model](https://github.com/CSCI-360-2022/Team-Too/wiki/Domain-Model)
+![Arch](https://user-images.githubusercontent.com/54377100/190493022-ee0262cc-22d9-49f6-850e-87acd8712c29.png)
+
 
 # **Use Cases**
 -----------------------------------------------------------
