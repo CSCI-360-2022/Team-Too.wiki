@@ -86,7 +86,7 @@ Stakeholders and Interest:
 
 -Students at College of Charleston: Students want to know what is happening at CofC and where they can buy their tickets. 
 
--College of Charleston: Want to sell their tickets, and maximimize capacity at events
+-College of Charleston: Want to sell their tickets, and maximize capacity at events
 
 -People who sell tickets: They want people to buy their tickets efficiently and at maximum capacity. 
 
@@ -217,7 +217,25 @@ Extensions:
 
 4c. Tries to buy tickets, buy while tying to buy their seats someone else got their seats before them.
 
-   1)Gets prompted that seats are already selected. 
+   1) Gets prompted that seats are already selected. 
+
+4d. Alumni picks seats, but wants different seats.
+ 
+   1) Alumni clicks option "change seats" to change seats. 
+
+5a. Alumni leaves after choosing seats.
+
+   1) Seats are saved in cart. 
+
+5b. Alumni returns after selecting seats and leaving, but find seats are now not available.
+
+   1)  Gets prompted that seats are unaviable.
+   
+   2) Alumni goes to cart, click on tickets, and select new seats. 
+
+
+
+
   
    
 
