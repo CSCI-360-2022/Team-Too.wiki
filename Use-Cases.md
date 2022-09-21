@@ -287,6 +287,10 @@ Extensions:
  
         1. Prompt student that this isn't 2008, and ask to use gmail account. 
 
+5b. They can't access their Google Calendar. 
+
+    1. Student has to fix issue with Google. 
+
 
 
 
