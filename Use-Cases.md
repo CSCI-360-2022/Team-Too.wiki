@@ -211,7 +211,7 @@ Extensions:
 
 4a. Tries to buy all the seats, even ones already selected.
 
-   1)Gets told it cant buy seats already selected. 
+   1)Gets told it can't buy seats already selected. 
 
 4b. Doesn't care what seats are chosen, doesn't select any. 
 
@@ -234,6 +234,60 @@ Extensions:
    1)  Gets prompted that seats are unavailable.
    
    2) Alumni goes to cart, click on tickets, and select new seats. 
+
+**Use Case UC4: Student buys tickets, tickets link to Google Calender**
+
+Scope: Web-based
+
+Level: User-goal
+
+Primary Actor: Student
+
+Stakeholders and Interest:
+
+-Eventgoer: Wants to attend events, having a website that shows all of CofC events will allow them to attend them more efficiently. 
+
+-Students at College of Charleston: Students want to know what is happening at CofC and where they can buy their tickets. 
+
+-College of Charleston: Want to sell their tickets, and maximize capacity at events
+
+-People who sell tickets: They want people to buy their tickets efficiently and at maximum capacity. 
+
+-Players: Want people to attend their events to show support and help fund their sport programs. 
+
+-Alumni: Want to know when events are happening and have easier access to buy them. Allows them to form groups easier to attend events. 
+
+-Fan interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events. 
+
+Precondition: Student has logged in. 
+
+Success guarantees: Student buys tickets and it link to their google calendar. 
+
+Main Success Scenario (or Basic Flow):
+
+1. Student looks up tickets. 
+
+2. Student finds tickets.
+
+3. Student clicks purchase tickets, and select seats.
+
+4. Student goes to pay.
+
+5. After paying, student selects option to link it to their google calendar. 
+
+6. Calendar gets updated with dates of the event.
+
+Extensions:
+
+5a. Google calendar couldn't be linked.
+ 
+    1. Student makes sure that a gmail account is associated with the account.
+      
+      1a. Gmail wasn't used. Student used a yahoo email. 
+ 
+        1. Prompt student that this isn't 2008, and ask to use gmail account. 
+
+
 
 
 
