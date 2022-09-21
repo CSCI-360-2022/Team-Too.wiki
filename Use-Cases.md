@@ -1,5 +1,5 @@
 
-Use Case UC1: Actor buying tickets
+**Use Case UC1: Actor buying tickets**
 
 Scope: Web-based
 
@@ -72,7 +72,7 @@ Extensions (or Alternative Flows):
 
 
 
-Use Case 2: Fan looks for group
+**Use Case 2: Fan looks for group**
 
 Scope: Web-based
 
@@ -159,7 +159,7 @@ Extensions:
 
 
 
-UC 3: Wants to buy specific seats for tickets. 
+**UC 3: Wants to buy specific seats for tickets. **
 
 Scope: Web-based
 
