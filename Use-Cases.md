@@ -191,17 +191,17 @@ Success guarantees: Alumni able to choose and receive tickets with specific seat
 
 Main Success Scenario (or Basic Flow):
 
-1). Alumni enters website.
+1. Alumni enters website.
 
-2). Searchers for team. Clicks buy tickets.
+2. Searchers for team. Clicks buy tickets.
 
-3). Clicks on choose seats.
+3. Clicks on choose seats.
 
-4). Chooses seats for all of the alumni. 
+4. Chooses seats for all of the alumni. 
 
-5). Tickets will equal to amount of seats chosen.
+5. Tickets will equal to amount of seats chosen.
 
-6). Checks out. 
+6. Checks out. 
 
 Extensions:
 
