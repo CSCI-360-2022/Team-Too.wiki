@@ -1,5 +1,5 @@
 
-                                                            Use Case UC1:
+                                                       Use Case UC1: Actor buying tickets
 
 Scope: Web-based
 
@@ -55,13 +55,35 @@ Extensions (or Alternative Flows):
 
 4. Eventgoer clicks on make account. Gets prompted to enter email and password.
 
-5. Enter username and password, and submits account.
+5. Eventgoer changes his mind and wants to use guest. 
 
-6. Answers verification email.
+6. Eventgoer leaves prompt. Seeing option to continue as guest.
 
-7. Eventgoer goes back to original website and logins. 
+7. Clicks on continue as guest.
 
-UC2
+*a. Proceeding from step 4.
+
+    1a. Eventgoer enter wrong password (Didn't follow password specifications).
+
+      1)Gets prompted to enter right password.
+
+    2a. Eventgoer enter wrong email.
+
+      1)Gets prompted to enter right email.
+
+    3a. Eventgoer enters already used email.
+
+      1)Gets prompted that email is already in use.
+
+
+
+
+
+
+
+
+
+                                                        Use Case 2: Fan looks for group
 
 Scope: Web-based
 
@@ -113,13 +135,35 @@ Extensions:
 
 1. Fan enters website.
 
-2. Fan tries to search for team. 
+2. Fan tries to search for team that doesn't exit. 
 
 3. Team doesn't exist. Gets prompted showing their is no matches.
 
-4. Fan manually searchers for team, by clicking on calendar. 
+*a. Fan has an account.
 
-5. Finds team. Buys tickets and is happy. 
+   2a)Enters wrong password.
+   
+      1)Clicks on forgot password
+
+      2)Gets asked for email.
+
+      3)Reset password email is sent
+
+*b Fan is already logged in.
+
+   1b)Fan tries to buy max amount of tickets.
+
+     1). Allows the maximum amount for those tickets to be bought.
+
+5a) Fan wants to remove tickets.
+
+    1). Fan goes to cart, and selects "-" near ticket to remove them. 
+  
+   
+
+
+
+
 
 
                                                           
