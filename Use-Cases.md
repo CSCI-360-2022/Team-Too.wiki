@@ -156,6 +156,60 @@ Extensions:
 5a) Fan wants to remove tickets.
 
     1). Fan goes to cart, and selects "-" near ticket to remove them. 
+
+
+
+UC 3: Wants to buy specific seats for tickets. 
+
+Scope: Web-based
+
+Level: User-goal
+
+Primary Actor: Alumni
+
+Stakeholders and Interest:
+
+-Eventgoer: Wants to attend events, having a website that shows all of CofC events will allow them to attend them more efficiently.
+
+-Students at College of Charleston: Students want to know what is happening at CofC and where they can buy their tickets.
+
+-College of Charleston: Want to sell their tickets, and maximize capacity at events
+
+-People who sell tickets: They want people to buy their tickets efficiently and at maximum capacity.
+
+-Players: Want people to attend their events to show support and help fund their sport programs.
+
+-Alumni: Want to know when events are happening and have easier access to buy them. Allows them to form groups easier to attend events.
+
+-Fan interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events.
+
+Precondition: Alumni has account. 
+
+Success guarantees: Alumni able to choose and receive tickets with specific seats. 
+
+Main Success Scenario (or Basic Flow):
+
+1). Alumni enters website.
+
+2). Searchers for team. Clicks buy tickets.
+
+3). Clicks on choose seats.
+
+4). Chooses seats for all of the alumni. 
+
+5). Tickets will equal to amount of seats chosen.
+
+6). Checks out. 
+
+Extensions:
+
+4a) Tries to buy all the seats, even ones already selected.
+
+   1)Gets told it cant buy seats already selected. 
+
+4b) Doesn't care what seats are choson, doesn't select any. 
+
+   1) Seats are randomly given. 
   
    
 
