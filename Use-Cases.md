@@ -61,17 +61,16 @@ Extensions (or Alternative Flows):
 
 7. Clicks on continue as guest.
 
-*a. Proceeding from step 4.
 
-    1a. Eventgoer enter wrong password (Didn't follow password specifications).
+4a. Eventgoer enter wrong password (Didn't follow password specifications).
 
       1)Gets prompted to enter right password.
 
-    2a. Eventgoer enter wrong email.
+4b. Eventgoer enter wrong email.
 
       1)Gets prompted to enter right email.
 
-    3a. Eventgoer enters already used email.
+4c. Eventgoer enters already used email.
 
       1)Gets prompted that email is already in use.
 
