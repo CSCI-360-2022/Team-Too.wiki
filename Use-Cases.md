@@ -51,19 +51,19 @@ Extensions (or Alternative Flows):
 
 3a. Eventgoer enter wrong password (Didn't follow password specifications).
 
-      1)Gets prompted to enter right password.
+      1) Gets prompted to enter right password.
 
 3b. Eventgoer enter wrong email.
 
-      1)Gets prompted to enter right email.
+      1) Gets prompted to enter right email.
 
 3c. Eventgoer enters already used email.
 
-      1)Gets prompted that email is already in use.
+      1) Gets prompted that email is already in use.
 
 5a. Eventgoer delete verification email, and still wants an account.
 
-      1). Eventgoer must go back to step 1. 
+      1) Eventgoer must go back to step 1. 
 
 
 
