@@ -229,7 +229,7 @@ Extensions:
 
 5b. Alumni returns after selecting seats and leaving, but find seats are now not available.
 
-   1)  Gets prompted that seats are unaviable.
+   1)  Gets prompted that seats are unavailable.
    
    2) Alumni goes to cart, click on tickets, and select new seats. 
 
