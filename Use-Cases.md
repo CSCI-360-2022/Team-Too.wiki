@@ -155,11 +155,13 @@ Extensions:
 8b. Fan wants to buy other tickets also.
 
      1) Rather than proceeding to cart, fan searches for other tickets and buy them. 
+
+
  
 
 
 
-**UC 3: Wants to buy specific seats for tickets. **
+**UC 3: Wants to buy specific seats for tickets**
 
 Scope: Web-based
 
