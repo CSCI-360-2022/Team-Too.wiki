@@ -33,7 +33,7 @@ Main Success Scenario (or Basic Flow):
 
 2. Eventgoer clicks on "Make Account".
 
-3. Prompt pops up, allows them to put in a email and password. 
+3. Prompt pops up, allows them to put in a email and password. Put in information. 
 
 4. Eventgoer clicks on finish. 
 
@@ -47,30 +47,17 @@ Main Success Scenario (or Basic Flow):
 
 Extensions (or Alternative Flows):
 
-1. Eventgoer goes to website to buy tickets. 
-
-2. Eventgoer selects an event he wants to attend, and selects to buy tickets.
-
-3. Gets prompted to make and account or continue as guest.
-
-4. Eventgoer clicks on make account. Gets prompted to enter email and password.
-
-5. Eventgoer changes his mind and wants to use guest. 
-
-6. Eventgoer leaves prompt. Seeing option to continue as guest.
-
-7. Clicks on continue as guest.
 
 
-4a. Eventgoer enter wrong password (Didn't follow password specifications).
+3a. Eventgoer enter wrong password (Didn't follow password specifications).
 
       1)Gets prompted to enter right password.
 
-4b. Eventgoer enter wrong email.
+3b. Eventgoer enter wrong email.
 
       1)Gets prompted to enter right email.
 
-4c. Eventgoer enters already used email.
+3c. Eventgoer enters already used email.
 
       1)Gets prompted that email is already in use.
 
@@ -131,12 +118,6 @@ Main Success Scenario:
 
 Extensions:
 
-1. Fan enters website.
-
-2. Fan tries to search for team that doesn't exit. 
-
-3. Team doesn't exist. Gets prompted showing their is no matches.
-
 *a. Fan has an account.
 
    2a)Enters wrong password.
@@ -147,15 +128,22 @@ Extensions:
 
       3)Reset password email is sent
 
-*b Fan is already logged in.
 
-   1b)Fan tries to buy max amount of tickets.
+5a.Fan tries to buy max amount of tickets.
 
      1). Allows the maximum amount for those tickets to be bought.
 
-5a) Fan wants to remove tickets.
+5b. Fan wants to remove tickets.
 
     1). Fan goes to cart, and selects "-" near ticket to remove them. 
+
+5c. Fan leaves website after selecting tickets.
+
+    1). Tickets are saved in the cart.
+
+8a. Stripe account doesn't exist.
+
+    1). Gets prompted that Stripe account doesn't exist. 
 
 
 
@@ -203,13 +191,21 @@ Main Success Scenario (or Basic Flow):
 
 Extensions:
 
-4a) Tries to buy all the seats, even ones already selected.
+2a. Searches for teams that don't exist.
+   
+   1)Gets prompted that it cant find teams. 
+
+4a. Tries to buy all the seats, even ones already selected.
 
    1)Gets told it cant buy seats already selected. 
 
-4b) Doesn't care what seats are choson, doesn't select any. 
+4b. Doesn't care what seats are chosen, doesn't select any. 
 
    1) Seats are randomly given. 
+
+4c. Tries to buy tickets, buy while tying to buy their seats someone else got their seats before them.
+
+   1)Gets prompted that seats are already selected. 
   
    
 
