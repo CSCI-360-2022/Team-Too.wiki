@@ -205,7 +205,7 @@ Extensions:
 
 2a. Searches for teams that don't exist.
    
-   1)Gets prompted that it cant find teams. 
+   1) Gets prompted that it cant find teams. 
 
 4a. Tries to buy all the seats, even ones already selected.
 
