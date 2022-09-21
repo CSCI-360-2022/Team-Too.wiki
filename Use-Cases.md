@@ -61,6 +61,10 @@ Extensions (or Alternative Flows):
 
       1)Gets prompted that email is already in use.
 
+5a. Eventgoer delete verification email, and still wants an account.
+
+      1). Eventgoer must go back to step 1. 
+
 
 
 
@@ -120,30 +124,38 @@ Extensions:
 
 *a. Fan has an account.
 
-   2a)Enters wrong password.
+   2a. Enters wrong password.
    
-      1)Clicks on forgot password
+      1) Clicks on forgot password
 
-      2)Gets asked for email.
+      2) Gets asked for email.
 
-      3)Reset password email is sent
+      3) Reset password email is sent
 
+3. Fan looks for team that doesn't exist.
 
-5a.Fan tries to buy max amount of tickets.
+     1) Gets prompted that team doesn't exist. 
 
-     1). Allows the maximum amount for those tickets to be bought.
+5a. Fan tries to buy max amount of tickets.
+
+     1) Allows the maximum amount for those tickets to be bought.
 
 5b. Fan wants to remove tickets.
 
-    1). Fan goes to cart, and selects "-" near ticket to remove them. 
+     1) Fan goes to cart, and selects "-" near ticket to remove them. 
 
 5c. Fan leaves website after selecting tickets.
 
-    1). Tickets are saved in the cart.
+     1) Tickets are saved in the cart.
 
 8a. Stripe account doesn't exist.
 
-    1). Gets prompted that Stripe account doesn't exist. 
+     1) Gets prompted that Stripe account doesn't exist.
+
+8b. Fan wants to buy other tickets also.
+
+     1) Rather than proceeding to cart, fan searches for other tickets and buy them. 
+ 
 
 
 
