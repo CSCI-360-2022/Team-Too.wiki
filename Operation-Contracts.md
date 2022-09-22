@@ -18,4 +18,20 @@ Postconditions: - The user has been returned the price of the selected event
                 - The user has been returned the date of the selected event
                 - The user has been returned available seats of the selected event
 
+Operation: buyTicket()
+Cross References: UC1: 
+Preconditions: Eventgoer has selected the event and number of tickets they wish to purchase
+
+Preconditions: - The user is able to use their Stripe account to purchase the correct number of tickets
+               - The user is emailed an electronic receipt of proof of their purchase
+               - The system's catalog of tickets is adjusted for the amount of tickets remaining.
+
+Operation: selectSeat(seatNum)
+Cross References: UC3: Actor wants to buy specific seats for tickets
+Preconditions: Eventgoer has selected an event, and has selected the number of tickets they wish to purchase.
+
+Postconditions: - The user has been returned a seating map of the seats currently available for reservation
+                - The user makes a selection of seats for reservation, and the system reserves them for the ticket holders
+
+
 ***
