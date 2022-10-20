@@ -40,3 +40,7 @@ The system will:
 # System Sequence Diagram
 --------------------------------
 [System Sequence Diagram](https://github.com/CSCI-360-2022/Team-Too/wiki/System-Sequence-Diagram)
+
+#Responsibilies
+--------------------------------
+[Object and Class](https://github.com/CSCI-360-2022/Team-Too/wiki/Responsibilities-for-Classes-and-Objects)
