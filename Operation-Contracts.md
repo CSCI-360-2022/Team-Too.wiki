@@ -56,20 +56,21 @@ Postconditions:
 - The user makes a selection of seats for reservation, and the system reserves them for the ticket holders<br />
 
 
-# Operation: Sanitation()
+# Operation: Sanitize(SEByDate(startDate,endDate) or Santized(SEByCateogry(CategoryTxt))<br />
+
 Cross Reference: Abuse Case Person Injects SQL<br />
 
-Precondition: login() or SearchEvents() must be submitted first<br />
+Precondition: SEbyDate() and SEByCategory*( must be submitted first<br />
 
 
 Postconditions: 
 - It'll scrub for any usage of SQL injection. <br />
 
 
-# Operation:finalizeOrder()
+# Operation:sendToCart(totalCost,ticketID)
 Cross Reference: Misuse Case person accidentally buys too many tickets. <br />
 
-Precondition: confirmOrder() function must be used first<br />
+Precondition: must have tickets<br />
 
 
 Postconditions:
