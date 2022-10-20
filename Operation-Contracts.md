@@ -67,7 +67,7 @@ Postconditions:
 - It'll scrub for any usage of SQL injection. <br />
 
 
-# Operation:sendToCart(totalCost,ticketID)
+# Operation:finalizeOrder(totalCost,tickets)
 Cross Reference: Misuse Case person accidentally buys too many tickets. <br />
 
 Precondition: must have tickets<br />
