@@ -19,6 +19,7 @@ The system will:
 # **Use Cases**
 -----------------------------------------------------------
 [Use Cases](https://github.com/CSCI-360-2022/Team-Too/wiki/Use-Cases)
+[Abuse & Misuse Case](https://github.com/CSCI-360-2022/Team-Too/wiki/Abuse-and-Misuse-Case)
 
 # **Deliverables**
 ----------------------------------------------------
