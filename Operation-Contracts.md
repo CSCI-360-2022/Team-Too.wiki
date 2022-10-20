@@ -32,7 +32,7 @@ Postconditions:
 
 
 # Operation: buyTicket()
-Cross References: UC1: <br />
+Cross References: UC1: Actor buys tickets<br />
 
 Preconditions: Eventgoer has selected the event and number of tickets they wish to purchase<br />
 
