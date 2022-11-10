@@ -1,4 +1,6 @@
 
+![Class Notes-17](https://user-images.githubusercontent.com/83289353/201132348-c4a4a3c7-3945-4dff-991b-cdc1c638efff.jpg)
+
 **Use Case UC1: Actor buying tickets**
 
 Scope: Web-based
