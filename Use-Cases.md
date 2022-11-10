@@ -72,6 +72,7 @@ Extensions (or Alternative Flows):
 
 
 
+![Class Notes-18](https://user-images.githubusercontent.com/83289353/201132450-392d9666-281c-424b-9fa2-9df2025576ac.jpg)
 
 
 **Use Case 2: Fan looks for group**
@@ -160,6 +161,7 @@ Extensions:
 
 
  
+![IMG_0597](https://user-images.githubusercontent.com/83289353/201132671-a489f3ba-68a8-456d-be6f-5f855c2e6a4d.jpg)
 
 
 
@@ -236,6 +238,10 @@ Extensions:
    1)  Gets prompted that seats are unavailable.
    
    2) Alumni goes to cart, click on tickets, and select new seats. 
+
+![Class Notes-19](https://user-images.githubusercontent.com/83289353/201132793-bffd1fd1-a43b-4ada-b217-01b7fc9a06f3.jpg)
+
+
 
 **Use Case UC4: Student buys tickets, tickets link to Google Calender**
 
