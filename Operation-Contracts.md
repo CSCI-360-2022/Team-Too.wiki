@@ -89,5 +89,25 @@ The system's catalog of tickets is adjusted for the amount of tickets remaining.
 
 The Google calendar sends a confirmation that the calendar has been updated.
 
+# Operation: completePurchase(totalcost, Tickets)
+Cross Reference: UC4
+
+Preconditions: User has confirmed their purchase.
+
+Postconditions: confirmation is sent to sign into the google calendar
+
+Operation: signIn()
+
+CrossReference: UC4
+
+Precondition: User has completed purchase, and has a google account.
+
+Post condition: The system is ready to update the calendar
+
+# Operation: CalendarUpdate()
+
+Preconditions: User has signed into their Google account.
+
+Postconditions: The calendar is updated, and confirmation is sent to the user.
 
 ***
