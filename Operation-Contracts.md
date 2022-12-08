@@ -105,6 +105,7 @@ Precondition: User has completed purchase, and has a google account.
 Post condition: The system is ready to update the calendar
 
 # Operation: CalendarUpdate()
+Cross Reference: UC4
 
 Preconditions: User has signed into their Google account.
 
