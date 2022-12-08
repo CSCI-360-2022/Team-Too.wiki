@@ -1,7 +1,7 @@
 
 ![Class Notes-17](https://user-images.githubusercontent.com/83289353/201132348-c4a4a3c7-3945-4dff-991b-cdc1c638efff.jpg)
 
-**Use Case UC1: Actor signs in with google account**
+**Use Case UC1: Making Account**
 
 Scope: Web-based
 
@@ -25,33 +25,34 @@ Stakeholders and Interest:
 
 -Fan interested in the teams playing: Want to see when their favorite teams are playing, and buy tickets to attend those events. 
 
-Precondition: Eventgoer hasn't sign in yet.
+Precondition: User doesn't have account
 
-Success guarantees: Eventgoer is able to sign in with google account.
+Success guarantees: Eventgoer makes an account
 
 Main Success Scenario (or Basic Flow):
 
-1. Eventgoer enters website. 
+1. User goes on websites.
 
-2. Eventgoer clicks on events list. 
+2. User clicks Sign In
 
-3. Eventgoer clicks Buy Tickets for event.
+3. User clicks make account.
 
-4. Eventgoer is lead to event page, on event page Eventgoer selects seats.
+4. User fills in information.
 
-5. Eventgoer clicks Add to Cart.
+5. User submits info.
 
-6. Eventgoer goes to cart, and clicks payment icon
+6. Verification email is sent. 
 
-7. Modal pops up, eventgoer clicks sign in.
+7. User confirms email.
 
-8. Window pops up with gmail to sign in, eventgoer signs in with email.
+8. Account is made.
 
-Extensions (or Alternative Flows):
+Extensions: 
 
+5.a User submits incorrect info. 
 
-8.a Eventgoer uses email that doesn't have capability to store calendar.
-    1) Eventgoer contacts google to allow access to calender.
+  1. Gets prompted to put in correct information.
+ 
 
 
 
@@ -234,6 +235,32 @@ Extensions:
 5b. They can't access their Google Calendar. 
 
     1. Student has to fix issue with Google. 
+
+
+A use case for signing in to a system might be as follows:
+
+1. The user opens the login page of the system.
+
+2. The user enters their username and password into the appropriate fields.
+
+3. The user clicks the "Sign In" button.
+
+4. The system verifies the username and password against its records.
+
+5. If the username and password are correct, the system allows the user to access their account.
+
+6. An alternate scenario might be as follows:
+
+Extensions:
+
+4.a If the username and password are incorrect, the system displays an error message and prompts the user to try again.
+
+ 1. The user re-enters their username and password and clicks the "Sign In" button.
+
+ 2. The system verifies the username and password again, and if they are correct, allows the user to access their account.
+
+
+
 
 
 
