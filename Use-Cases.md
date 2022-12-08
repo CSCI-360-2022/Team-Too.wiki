@@ -234,30 +234,10 @@ Extensions:
       
 5b. They can't access their Google Calendar. 
 
-    1. Student has to fix issue with Google. 
+    1. Student makes sure gmail is used. 
 
 
-A use case for signing in to a system might be as follows:
 
-1. The user opens the login page of the system.
-
-2. The user enters their username and password into the appropriate fields.
-
-3. The user clicks the "Sign In" button.
-
-4. The system verifies the username and password against its records.
-
-5. If the username and password are correct, the system allows the user to access their account.
-
-6. An alternate scenario might be as follows:
-
-Extensions:
-
-4.a If the username and password are incorrect, the system displays an error message and prompts the user to try again.
-
- 1. The user re-enters their username and password and clicks the "Sign In" button.
-
- 2. The system verifies the username and password again, and if they are correct, allows the user to access their account.
 
 
 
