@@ -1,5 +1,5 @@
 
-![diagram1](https://user-images.githubusercontent.com/83289353/206553947-249e5308-9c72-4ce3-b6ba-acf7ba9d6fed.jpeg)
+
 
 
 **Use Case UC1: Making Account**
@@ -60,7 +60,7 @@ Extensions:
 
 
 
-![diagram1](https://user-images.githubusercontent.com/83289353/206554020-63c664e0-6216-471e-a482-663909caf73b.jpeg)
+![diagram1](https://user-images.githubusercontent.com/83289353/206553947-249e5308-9c72-4ce3-b6ba-acf7ba9d6fed.jpeg)
 
 
 
@@ -113,7 +113,9 @@ Extensions:
 
 
  
-![IMG_0597](https://user-images.githubusercontent.com/83289353/201132671-a489f3ba-68a8-456d-be6f-5f855c2e6a4d.jpg)
+
+![diagram2](https://user-images.githubusercontent.com/83289353/206554530-bf7dfa9e-75b3-4269-b862-3a4c2548be01.jpeg)
+
 
 
 
