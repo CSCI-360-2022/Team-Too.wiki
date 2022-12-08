@@ -1,4 +1,4 @@
-# Abuse Case: Person injects SQL<br />
+# Abuse Case: Person injects SQL<br /> (SOLVED, we used different database)
 Resource: Unlimited. Has backing from the Chinese government.<br />
 
 
