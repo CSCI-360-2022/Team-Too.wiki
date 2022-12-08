@@ -61,7 +61,7 @@ Precondition: SEbyDate() and SEByCategory*( must be submitted first<br />
 
 Postconditions: 
 - It'll scrub for any usage of SQL injection. <br />
-
+- We found that by using AWS Amplify, SQL injections would not be an issue. <br />
 
 # Operation:finalizeOrder(totalCost,tickets)
 Cross Reference: Misuse Case person accidentally buys too many tickets. <br />
