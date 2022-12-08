@@ -73,7 +73,7 @@ Postconditions:
 - confirmation() is sent back to cart, confirming order. <br />
 
 
-#Operation: confirmOrder(totalCost)
+# Operation: confirmOrder(totalCost)
 
 Cross Reference: UC4: Student buys tickets, links to account.
 
