@@ -1,5 +1,6 @@
 
-![Class Notes-17](https://user-images.githubusercontent.com/83289353/201132348-c4a4a3c7-3945-4dff-991b-cdc1c638efff.jpg)
+![diagram1](https://user-images.githubusercontent.com/83289353/206553947-249e5308-9c72-4ce3-b6ba-acf7ba9d6fed.jpeg)
+
 
 **Use Case UC1: Making Account**
 
@@ -59,7 +60,8 @@ Extensions:
 
 
 
-![Class Notes-18](https://user-images.githubusercontent.com/83289353/201132450-392d9666-281c-424b-9fa2-9df2025576ac.jpg)
+![diagram1](https://user-images.githubusercontent.com/83289353/206554020-63c664e0-6216-471e-a482-663909caf73b.jpeg)
+
 
 
 **Use Case 2: Fan looks for group**
