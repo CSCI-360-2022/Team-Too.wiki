@@ -1,34 +1,30 @@
-# Operation: login(userName,password)
-Cross References: UC1: Actor Buys a Ticket<br />
-Preconditions: Eventgoer has gone to the web app<br />
+# Operation: StateDatePicked, EndDatePicked
+Cross References: UC2: Fan looks for group<br />
+Preconditions: Fan is on website<br />
 
 
 Postconditions: 
-- The user has been authenticated. <br />
+- Events that followed under event returned. <br />
 
 
-# Operation: searchEvents(startDate,endDate)
-Cross References: UC1: Actor Buys a Ticket<br />
-
-Preconditions: Eventgoer has registered for an account and has successfully logged in. <br />
-
-
-Postconditions: 
-- The user has been returned a list of events that fall between the dates the user set.<br />
-
-
-# Operation: selectEvent(eventID)
-Cross References: UC1: Actor Buys a Ticket<br />
-
-Preconditions: Eventgoer has been given a list of events, and has clicked on an event they wish to know more about. <br />
+# Operation: FilterBadge
+Cross References: UC2: Fan looks for group<br />
+Preconditions: Fan on website. <br />
 
 
 Postconditions: 
-- The user has been returned the price of the selected event<br />
+- Event gets filtered and returned.<br />
 
-- The user has been returned the date of the selected event<br />
 
-- The user has been returned available seats of the selected event<br />
+# Operation: selectEvent
+Cross References: UC4: Student buys tickets, links to Account<br />
+
+Preconditions: Eventgoer is on website <br />
+
+
+Postconditions: 
+- Ticket gets selected<br />
+
 
 
 # Operation: buyTicket()
