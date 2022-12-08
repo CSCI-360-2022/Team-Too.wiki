@@ -12,9 +12,9 @@ The system will:
 * Update the current ticket inventory
   * if time permits allow an event goer to reserve a seat.
 
-# **Domain Model**
+# **Model**
 ---------------------------------------------------
-[Domain Model](https://github.com/CSCI-360-2022/Team-Too/wiki/Domain-Model)
+[Model](https://github.com/CSCI-360-2022/Team-Too/wiki/Domain-Model)
 
 # **Use Cases**
 -----------------------------------------------------------
