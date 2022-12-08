@@ -1,4 +1,5 @@
 
+![diagram3](https://user-images.githubusercontent.com/83289353/206555914-04a60d16-9c90-4f88-8abb-41eface74916.jpeg)
 
 
 
@@ -28,7 +29,7 @@ Stakeholders and Interest:
 
 Precondition: User doesn't have account
 
-Success guarantees: Eventgoer makes an account
+Success guarantees: User makes an account
 
 Main Success Scenario (or Basic Flow):
 
