@@ -73,6 +73,21 @@ Postconditions:
 - confirmation() is sent back to cart, confirming order. <br />
 
 
+#Operation: confirmOrder(totalCost)
+
+Cross Reference: UC4: Student buys tickets, links to account.
+
+Preconditions: eventgoer has finished adding items to the cart, and is ready to complete purchase
+
+Postconditions: 
+
+The user is able to use their Stripe account to purchase the correct number of tickets
+
+The user is emailed an electronic receipt of proof of their purchase
+
+The system's catalog of tickets is adjusted for the amount of tickets remaining.
+
+The Google calendar sends a confirmation that the calendar has been updated.
 
 
 ***
